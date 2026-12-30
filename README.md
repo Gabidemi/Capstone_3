@@ -13,7 +13,7 @@ This is my Power BI dashboard Capstone Presentation that analyzes South Region s
 | Total revenue | $8.00M |
 | Sales records | 57.3K |
 | Leading state | Florida |
-| Top store | Beaumont ($637.8K) |
+| Top store | Beaumont |
 | Top product category | Technology & Accessories |
  
 ## Key Findings
@@ -35,7 +35,7 @@ Revenue was nearly flat in 2024, then rose sharply in 2025.
 |---|---|---|
 | Florida | $3.93M | 49.15% |
 | Texas | $3.42M | 42.74% |
-| South Carolina | $0.65M | 8.11% |
+| South Carolina | $650K | 8.11% |
  
 ### Stores
  
