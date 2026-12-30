@@ -82,6 +82,5 @@ Technology & Accessories accounts for 71% of South Region revenue.
 ## Recommendations for Next Quarter
  
 1. **Secure tech inventory**, especially in Beaumont, Miami and Tallahassee.
-2. **Prepare for spring-term demand** for textbooks and technology.
 3. **Investigate Dallas** for data gaps, opening date, traffic or staffing issues.
 4. **Test product bundles** in a few stores and compare against stores without them.
