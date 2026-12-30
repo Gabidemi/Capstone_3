@@ -22,6 +22,7 @@ A Power BI dashboard analyzing South Region sales for EmporiUm, 2022–2025.
 | 2023 | $1.87M | +46% |
 | 2024 | $1.88M | +0.3% |
 | 2025 | $2.96M | +58% |
+
 Revenue was nearly flat in 2024, then rose sharply in 2025.
  
 ### States
@@ -41,11 +42,13 @@ Revenue was nearly flat in 2024, then rose sharply in 2025.
 | 3 | Tallahassee | $541.7K | Georgetown | $269.3K |
 | 4 | Fort Worth | $351.8K | Naples | $259.6K |
 | 5 | Greenville | $337.0K | Dallas | $54.4K |
+
 Dallas is far below every other store in the bottom five.
  
 ### Regional Comparison
  
 The South ranks second of four regions in in-store revenue:
+
 | Region | Revenue | Share |
 |---|---|---|
 | Northeast | $24.24M | 53.42% |
@@ -63,6 +66,7 @@ The South ranks second of four regions in in-store revenue:
 | Art Supplies | $292.4K |
 | Books (General) | $138.4K |
 | Stationery and Supplies | $124.6K |
+
 Technology & Accessories accounts for 71% of South Region revenue.
  
 ### Books and Authors
