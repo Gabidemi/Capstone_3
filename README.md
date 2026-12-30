@@ -1,8 +1,8 @@
 # EmporiUm: South Region Sales Performance
-Author: Gbolahan Abidemi
-Region: South
-States: Florida, Texas, South Carolina
-Sales Managers: Lana llana, Jeff Howdy, Len Jenson
+1. **Author:** Gbolahan Abidemi
+2. **Region:** South
+3. **States:** Florida, Texas, South Carolina
+4. **Sales Managers:** Lana llana, Jeff Howdy, Len Jenson
 
 This is my Power BI dashboard Capstone Presentation that analyzes South Region sales for EmporiUm, 2022–2025 as well as recommendations for the next quarter.
  
@@ -86,8 +86,8 @@ Technology & Accessories accounts for 71% of South Region revenue.
 ## Recommendations for Next Quarter
  
 1. **Secure tech inventory**, especially in Beaumont, Miami and Tallahassee.
-3. **Investigate Dallas** for data gaps, opening date, traffic or staffing issues.
-4. **Test product bundles** in a few stores and compare against stores without them.
+2. **Investigate Dallas** for data gaps, opening date, traffic or staffing issues.
+3. **Test product bundles** in a few stores and compare against stores without them.
 
 ## Important Links:
 
