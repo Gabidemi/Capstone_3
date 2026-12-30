@@ -1,6 +1,6 @@
 # EmporiUm: South Region Sales Performance
  
-A Power BI dashboard analyzing South Region sales for EmporiUm, 2022–2025.
+This is my Power BI dashboard Capstone Presentation that analyzes South Region sales for EmporiUm, 2022–2025 as well as recommendations for the next quarter.
  
 ## At a Glance
  
