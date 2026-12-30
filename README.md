@@ -82,7 +82,9 @@ Technology & Accessories accounts for 71% of South Region revenue.
 | 3 | The Art of War | $3.4K | J.R.R. Tolkien | $5.9K |
 | 4 | Black Holes and Baby Universes | $3.3K | J.K. Rowling | $5.8K |
 | 5 | Mockingjay | $3.3K | Malcolm Gladwell | $4.8K |
- 
+
+The Book and authors are ranked separately 
+
 ## Recommendations for Next Quarter
  
 1. **Secure tech inventory**, especially in Beaumont, Miami and Tallahassee.
